@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/setup-python@v2
         with:
-            python-version: '3.8'
+            python-version: '3.12'
       - uses: actions/checkout@v2
       - name: Generate PluginMaster
         run: python generate_pluginmaster.py
